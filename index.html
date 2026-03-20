@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Web App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1>Smart Web Application</h1>
+  <p>Contact + Task Manager</p>
+</header>
+
+<main class="grid-container">
+
+  <!-- Contact Form -->
+  <section class="card">
+    <h2>Contact Form</h2>
+    <form id="contactForm">
+
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+      </div>
+
+      <div class="form-group">
+        <label>Message</label>
+        <textarea id="message" placeholder="Enter your message"></textarea>
+      </div>
+
+      <button type="submit">Submit</button>
+      <p id="formMsg"></p>
+    </form>
+  </section>
+
+  <!-- To-Do List -->
+  <section class="card">
+    <h2>Task Manager</h2>
+
+    <div class="todo-box">
+      <input type="text" id="taskInput" placeholder="Add a task...">
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 | Developed for Skill Enhancement</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
